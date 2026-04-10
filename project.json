@@ -1,0 +1,23 @@
+{
+  "overview": "Dekho TV News is a premium Indian digital news portal demo — a visually polished, fully responsive showcase site built for a client pitch. It features a dramatic dark editorial design with breaking news hero, live TV section, article pages, and category-specific content.",
+  "features": [
+    "Home page with breaking news hero, featured stories grid, and animated news ticker",
+    "Top stories list, watch live section with pulsing LIVE badge, and category sections (Business, Sports, Tech)",
+    "Opinion/editorial columnist section and newsletter signup banner",
+    "Full article detail page with breadcrumbs, share buttons, pull-quote, and related stories",
+    "Live TV page with schedule sidebar and earlier today clips",
+    "Deep navy/red/gold brand palette with Playfair Display serif headlines",
+    "Fully responsive mobile-first design with smooth hover animations"
+  ],
+  "category": "showcase",
+  "tags": [
+    "news",
+    "portal",
+    "india",
+    "demo",
+    "editorial",
+    "dark-theme",
+    "responsive"
+  ],
+  "last_updated": "2026-04-10T05:07:38.465Z"
+}
